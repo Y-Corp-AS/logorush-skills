@@ -1,11 +1,12 @@
-# LogoRush — Claude Code Skill
+# LogoRush — AI Coding Agent Skill
 
-Generate AI logos, manage brand assets, and export production-ready icon packs — all from Claude Code.
+Generate AI logos, manage brand assets, and export production-ready icon packs — from any AI coding agent that supports skills.
 
-Describe a logo, remix variations until it feels right, and ship platform-ready icons without leaving your terminal.
+Describe a logo, remix variations until it feels right, and ship platform-ready icons without leaving your editor.
 
 ## Prerequisites
 
+- An AI coding agent with skill support (Claude Code, Codex, etc.)
 - A [LogoRush](https://logoru.sh) account with an **active plan**
 - An **API key** — generate one from [logoru.sh/mcp](https://logoru.sh/mcp)
 
@@ -14,12 +15,12 @@ Describe a logo, remix variations until it feels right, and ship platform-ready 
 **1. Install the skill**
 
 ```bash
-npx skills install logorush
+npx skills add YCorp/logorush
 ```
 
 **2. Use it**
 
-Type `/logorush` in Claude Code. It will ask for your API key and connect the MCP server automatically.
+Invoke the skill in your agent (e.g. type `/logorush` in Claude Code). It will ask for your API key and connect the MCP server automatically.
 
 Then just ask naturally:
 
@@ -27,7 +28,7 @@ Then just ask naturally:
 
 ## Manual MCP Setup
 
-If you prefer to connect the MCP server yourself (or use Cursor, Windsurf, or another MCP client):
+If your agent doesn't support skills, or you prefer to connect the MCP server yourself:
 
 ### Claude Code
 
@@ -55,7 +56,7 @@ Add this to your editor's MCP config (`.cursor/mcp.json` or similar):
 
 ## Available Tools
 
-10 MCP tools available once connected. Your AI assistant picks the right one automatically.
+10 MCP tools available once connected. Your AI agent picks the right one automatically.
 
 | Tool | Description |
 |------|-------------|
