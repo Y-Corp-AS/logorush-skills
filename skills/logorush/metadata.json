@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "organization": "YCorp",
+  "date": "April 2026",
+  "abstract": "Generate AI logos, manage brand assets, and export production-ready icon packs using LogoRush. Supports PWA, Chrome Extension, iOS, and Android icon bundles.",
+  "references": [
+    "https://logoru.sh",
+    "https://logoru.sh/mcp"
+  ]
+}

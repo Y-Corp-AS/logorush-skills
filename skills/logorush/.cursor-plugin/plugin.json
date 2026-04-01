@@ -1,0 +1,13 @@
+{
+  "name": "logorush",
+  "version": "1.0.0",
+  "description": "Generate AI logos, manage brand assets, and export production-ready icon packs via MCP",
+  "author": {
+    "name": "YCorp"
+  },
+  "homepage": "https://logoru.sh",
+  "repository": "https://github.com/Y-Corp-AS/logorush",
+  "license": "MIT",
+  "keywords": ["logo", "branding", "icons", "design", "mcp"],
+  "logo": "../../assets/logo.png"
+}

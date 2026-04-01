@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="LogoRush" width="120" />
+</p>
+
 # LogoRush — AI Coding Agent Skill
 
 Generate AI logos, manage brand assets, and export production-ready icon packs — from any AI coding agent that supports skills.

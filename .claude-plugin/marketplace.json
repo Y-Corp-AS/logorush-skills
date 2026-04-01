@@ -1,0 +1,20 @@
+{
+  "name": "logorush",
+  "owner": {
+    "name": "YCorp"
+  },
+  "metadata": {
+    "description": "Official LogoRush plugins for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "logorush",
+      "source": "./skills/logorush",
+      "description": "Generate AI logos, manage brand assets, and export production-ready icon packs via MCP",
+      "version": "1.0.0",
+      "category": "design",
+      "tags": ["logo", "branding", "icons", "design", "mcp"]
+    }
+  ]
+}
